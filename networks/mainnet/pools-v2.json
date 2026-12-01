@@ -1975,5 +1975,16 @@
       "/SegPool/"
     ],
     "link": "https://ecash.segpool.com"
+  },
+  {
+    "id": 3010,
+    "name": "solopool.site ECX",
+    "addresses": [
+      "bc1qzrg9q29hvlt808emamvs6aq79a6akvfxc7y7xu"
+    ],
+    "tags": [
+      "/solopool.site/"
+    ],
+    "link": "https://solopool.site"
   }
 ]
