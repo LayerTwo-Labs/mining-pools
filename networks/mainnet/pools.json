@@ -85,7 +85,7 @@
       "chain": "mainnet",
       "mode": "solo",
       "fee_bps": 10,
-      "coinbase_tag": "/bip300xyz/",
+      "coinbase_tag": "/gbt.ecash.com/",
       "stratum_url": "stratum+tcp://pool.bip300.xyz:3334",
       "dashboard_url": "http://pool.bip300.xyz",
       "status_url": "http://pool.bip300.xyz/api/status",
