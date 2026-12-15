@@ -1,7 +1,7 @@
 {
   "$comment": "The pools on the mainnet forknet. Add yours by opening a PR that appends one object to \"pools\". Every field marked required in README.md must be present, and \"chain\" must read \"mainnet\". coinbase_tag is the important one: it is the only thing that lets an explorer attribute a mined block to you. This file is hand-edited; the pools-v2.json beside it is generated from it by tools/build.py, so run that script and commit its output in the same PR.",
   "network": "mainnet",
-  "updated": "2026-11-17",
+  "updated": "2026-12-01",
   "schema_version": 1,
   "pools": [
     {
@@ -162,6 +162,22 @@
       "software": "simplepool",
       "logo": "mining-pool-logos/segpool.png",
       "contact": "https://t.me/SegPoolECX"
+    },
+    {
+      "name": "solopool.site ECX",
+      "operator": "solopool.site",
+      "chain": "mainnet",
+      "mode": "solo + pplns",
+      "fee_bps": 100,
+      "coinbase_tag": "/solopool.site/",
+      "stratum_url": "stratum+tcp://solopool.site:5398",
+      "dashboard_url": "https://solopool.site",
+      "status_url": null,
+      "operator_address": "bc1qzrg9q29hvlt808emamvs6aq79a6akvfxc7y7xu",
+      "pool_btc_address": null,
+      "payout": "Two ports, same tag. PPLNS on :5398 (stratum below): every block's coinbase pays each miner in the PPLNS window directly. Solo on :5397 (stratum+tcp://solopool.site:5397): the finder gets the whole block. Username is your ECX address plus a rig name (bc1q, bc1p, 1 or 3, e.g. ADDRESS.rig1), any password. 1% fee in the coinbase, the pool never holds funds.",
+      "software": "SoloMinerPool (NOMP-based) + bip300301_enforcer",
+      "contact": "https://solopool.site"
     }
   ]
 }
